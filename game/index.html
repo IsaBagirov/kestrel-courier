@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Kestrel Courier — an original hand-drawn 3D-projected flight game. Three sorties over one coast: lantern rings at golden hour, a storm corridor to a wet strip, and a night watch beside the lighthouse.">
+  <title>Kestrel Courier — Sky Lantern Run</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main id="rig">
+    <div id="stage">
+      <canvas id="stage-canvas" width="1280" height="720" tabindex="0" role="img"
+        aria-label="Kestrel Courier: an orange bush plane flies over a coastal valley toward glowing lantern rings. Play with keys W, arrow keys, A and D to fly, C for the cockpit, P to pause, R to restart."></canvas>
+      <div id="boot" aria-hidden="true">
+        <div class="boot-mark"></div>
+        <p>KESTREL COURIER</p>
+        <span>paving the coast…</span>
+      </div>
+    </div>
+  </main>
+  <noscript>
+    <p class="nojs">Kestrel Courier is a hand-made canvas flight game and needs JavaScript switched on.</p>
+  </noscript>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover" },
+  { "name": "2-lantern-run.jpg", "query": "?shot=home" },
+  { "name": "3-storm-relay.jpg", "query": "?shot=storm" },
+  { "name": "4-night-cockpit.jpg", "query": "?shot=night-cockpit" }
+]
