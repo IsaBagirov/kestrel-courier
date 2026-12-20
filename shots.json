@@ -1,6 +1,6 @@
 [
-  { "name": "1-cover.jpg", "query": "?shot=cover" },
-  { "name": "2-lantern-run.jpg", "query": "?shot=home" },
+  { "name": "1-cover.jpg", "query": "?shot=lantern", "pose": "banked chase view, roll 0.42, 118 m out on lantern 3" },
+  { "name": "2-lantern-run.jpg", "query": "?shot=rings2", "pose": "banked chase view, roll -0.36, 126 m out on lantern 6" },
   { "name": "3-storm-relay.jpg", "query": "?shot=storm" },
   { "name": "4-night-cockpit.jpg", "query": "?shot=night-cockpit" }
 ]
